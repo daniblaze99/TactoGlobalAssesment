@@ -1,0 +1,88 @@
+import { TodoItem } from "@/types";
+
+    export const sampleData: TodoItem[] = [
+    {
+        id: '1',
+        name: 'MKV Intranet V2',
+        date: '04/06/2024 - 16/06/2024',
+        assignee: [{ name: 'John Doe', count: 21 }],
+        priority: 'medium',
+    },
+    {
+        id: '2',
+        name: 'Design System',
+        date: '23/06/2024 - 24/06/2024',
+        assignee: [{ name: 'Jane Smith', count: 2 }],
+        priority: 'high',
+    },
+    {
+        id: '3',
+        name: 'Medical Appointment',
+        date: '16/06/2024 - 18/06/2024',
+        assignee: [{ name: 'Mike Johnson' }],
+        priority: 'low',
+    },
+    {
+        id: '4',
+        name: 'MKV Intranet V2',
+        date: '04/06/2024 - 16/06/2024',
+        assignee: [{ name: 'John Doe', count: 21 }],
+        priority: 'medium',
+    },
+    {
+        id: '5',
+        name: 'Design System',
+        date: '23/06/2024 - 24/06/2024',
+        assignee: [{ name: 'Jane Smith', count: 2 }],
+        priority: 'high',
+    },
+    {
+        id: '6',
+        name: 'Medical Appointment',
+        date: '16/06/2024 - 18/06/2024',
+        assignee: [{ name: 'Mike Johnson' }],
+        priority: 'high',
+    },
+    {
+        id: '7',
+        name: 'MKV Intranet V2',
+        date: '04/06/2024 - 16/06/2024',
+        assignee: [{ name: 'John Doe', count: 21 }],
+        priority: 'medium',
+    },
+    {
+        id: '8',
+        name: 'Design System',
+        date: '23/06/2024 - 24/06/2024',
+        assignee: [{ name: 'Jane Smith', count: 2 }],
+        priority: 'high',
+    },
+    {
+        id: '9',
+        name: 'Medical Appointment',
+        date: '16/06/2024 - 18/06/2024',
+        assignee: [{ name: 'Mike Johnson' }],
+        priority: 'high',
+    },
+    {
+        id: '10',
+        name: 'MKV Intranet V2',
+        date: '04/06/2024 - 16/06/2024',
+        assignee: [{ name: 'John Doe', count: 21 }],
+        priority: 'medium',
+    },
+    {
+        id: '11',
+        name: 'Design System',
+        date: '23/06/2024 - 24/06/2024',
+        assignee: [{ name: 'Jane Smith', count: 2 }],
+        priority: 'high',
+    },
+    {
+        id: '12',
+        name: 'Medical Appointment',
+        date: '16/06/2024 - 18/06/2024',
+        assignee: [{ name: 'Mike Johnson' }],
+        priority: 'high',
+    },
+];
