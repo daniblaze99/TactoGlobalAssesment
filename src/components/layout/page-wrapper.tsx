@@ -20,7 +20,7 @@ export const PageWrapper = ({ children }: PageWrapperProps) => {
                 className="min-h-screen"
                 style={{
                     marginLeft: isSidebarOpen ? '250px' : '100px',
-                    marginTop: '90px', // Height of the topbar
+                    marginTop: '90px',
                     paddingLeft: '50px',
                     paddingRight: '50px',
                     paddingTop: '30px',

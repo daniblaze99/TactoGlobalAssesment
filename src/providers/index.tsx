@@ -16,12 +16,9 @@ const Providers = ({ children }: { children: ReactNode }) => {
       <PersistGate loading={null} persistor={persistor}>
         <QueryClientProvider client={queryClient}>
           <NuqsAdapter>
-
             <ChakraProvider value={defaultSystem}>
               {children}
-
             </ChakraProvider>
-
           </NuqsAdapter>
         </QueryClientProvider>
       </PersistGate>

@@ -1,17 +1,8 @@
 'use client';
-import { ReactNode } from 'react';
+import { SidebarItemProps } from '@/types';
 import { LuBuilding2 } from 'react-icons/lu';
 
-interface SidebarItemProps {
-    icon?: ReactNode;
-    label: string;
-    isActive?: boolean;
-    isCollapsed?: boolean;
-    onClick?: () => void;
-    hasSubItems?: boolean;
-    isExpanded?: boolean;
-    onToggle?: () => void;
-}
+
 
 export const SidebarItem = ({
     icon = <LuBuilding2 size={20} />,
@@ -35,19 +26,19 @@ export const SidebarItem = ({
       `}
             onClick={hasSubItems ? onToggle : onClick}
         >
-    
+
             <div className={`flex-shrink-0 ${isActive ? 'text-blue-600' : 'text-gray-600'}`}>
                 {icon}
             </div>
 
-           
+
             {!isCollapsed && (
                 <span className={`text-sm font-semibold flex-1 ${isActive ? 'text-blue-700' : 'text-gray-700'}`}>
                     {label}
                 </span>
             )}
 
-            {/* Expand/Collapse arrow for sub-items */}
+            {/* Collapsible arrow for sub-items */}
             {hasSubItems && !isCollapsed && (
                 <div className="flex-shrink-0">
                     <svg
@@ -56,7 +47,7 @@ export const SidebarItem = ({
                         stroke="currentColor"
                         viewBox="0 0 24 24"
                     >
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
                     </svg>
                 </div>
             )}

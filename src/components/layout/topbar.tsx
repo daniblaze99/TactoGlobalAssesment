@@ -1,7 +1,5 @@
 'use client';
-
 import { HStack, Button, Text, Image } from '@chakra-ui/react';
-
 import { useAppSelector } from '@/hooks/redux';
 import { LuSearch, LuX, LuBell } from 'react-icons/lu';
 import TopBarImage from "@/assets/images/top-bar-stuff.png"
@@ -25,9 +23,6 @@ export const Topbar = () => {
                 paddingBottom: '22px',
             }}
         >
-
-
-
             <div className="flex items-center bg-[#F7F7F7] rounded-[10px] px-3 min-w-[200px]" style={{ border: '1px solid #CDD6E9', paddingTop: '14px', paddingBottom: '14px', paddingLeft: '14px', paddingRight: '14px' }}>
                 <LuSearch size={16} className="text-gray-500 mr-2" />
                 <input
@@ -41,7 +36,6 @@ export const Topbar = () => {
 
 
             <div className="flex items-center gap-2">
-
                 <Image src={TopBarImage.src} alt="logo" width={214} height={54} />
             </div>
 
